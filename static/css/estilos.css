@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: #f1f1f1;
+    color: #292929;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+}
+
+.inicio {
+    padding: 48px 30px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+}
+
+h1 {
+    margin-top: 0;
+    margin-bottom: 28px;
+    font-size: 30px;
+}
+
+.inicio p {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.menu-botones {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.boton {
+    display: inline-block;
+    border: 0;
+    border-radius: 4px;
+    padding: 14px 25px;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.boton-morado {
+    background: #b000b5;
+    min-width: 145px;
+    min-height: 125px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boton-verde {
+    background: #8bc820;
+    min-width: 145px;
+    min-height: 125px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.boton-azul {
+    background: #087be5;
+    margin-top: 18px;
+}
+
+.tarjeta {
+    max-width: 620px;
+    padding: 35px 28px;
+    background: #fff;
+    border-radius: 7px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+label {
+    margin: 12px 0 7px;
+    color: #555;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 16px;
+}
+
+form .boton {
+    align-self: center;
+}
+
+.mensaje {
+    margin-top: 24px;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.error {
+    color: #c62828;
+}
+
+.exito {
+    color: #23823b;
+}
+
+.resultados {
+    text-align: left;
+    line-height: 1.5;
+    margin: 20px 0;
+}
+
+.total {
+    font-size: 20px;
+    color: #08733a;
+}
+
+.volver {
+    display: block;
+    margin-top: 25px;
+    color: #087be5;
+    text-decoration: none;
+}
+
+.volver:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 25px;
+    }
+
+    .tarjeta {
+        padding: 28px 18px;
+    }
+}

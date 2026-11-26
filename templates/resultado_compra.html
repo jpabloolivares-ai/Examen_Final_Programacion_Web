@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultado de compra</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/estilos.css') }}">
+</head>
+<body>
+    <main class="contenedor tarjeta">
+        <h1>Resultado de la compra</h1>
+        <div class="resultados">
+            <p><strong>Nombre del cliente:</strong> {{ resultado.nombre }}</p>
+            <p><strong>Cantidad de tarros:</strong> {{ resultado.cantidad }}</p>
+            <p><strong>Total sin descuento:</strong> ${{ "%.0f"|format(resultado.total_sin_descuento) }}</p>
+            <p><strong>Descuento aplicado:</strong> {{ resultado.porcentaje_descuento }}% (${{ "%.0f"|format(resultado.descuento) }})</p>
+            <p class="total"><strong>Total a pagar:</strong> ${{ "%.0f"|format(resultado.total_pagar) }}</p>
+        </div>
+        <a class="boton boton-azul" href="{{ url_for('ejercicio1') }}">Realizar otro cálculo</a>
+        <a class="volver" href="{{ url_for('inicio') }}">Volver al menú principal</a>
+    </main>
+</body>
+</html>
